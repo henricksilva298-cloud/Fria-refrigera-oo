@@ -390,7 +390,7 @@ footer p{color:var(--mut);font-size:.93rem;max-width:30em}
           <label class="fl" for="fServico">Serviço *</label>
           <select id="fServico">
             <option value="">Selecione o serviço…</option>
-            <option>Câmara fria</option><option>Ilha refrigeradora</option><option>Quadro de comando</option>
+            <option>Câmara fria</option><option>Ilha refrigeradora</option>
             <option>Refrigerador de Danone</option><option>Balcão de açougue</option><option>Geladeira expositora</option>
             <option>Ar-condicionado Cassete</option><option>Ar-condicionado Piso Teto</option>
             <option>Manutenção preventiva</option><option>Manutenção corretiva</option><option>Outros serviços</option>
@@ -780,7 +780,6 @@ var SERVICES=[
 var PRICES=[
  {s:'Câmara fria',v:'R$ 500,00',u:'por metro quadrado',d:'Referência para construção e instalação, conforme o projeto.'},
  {s:'Ilha refrigeradora',v:'R$ 4.000,00',u:'1 ponto + tubulação',d:'Mais o valor da metragem de tubulação necessária.'},
- {s:'Quadro de comando',v:'R$ 700,00',u:'por ponto',d:'Referência por ponto de comando instalado.'},
  {s:'Refrigerador de Danone',v:'R$ 4.000,00',u:'+ tubulação',d:'Mais o valor da metragem de tubulação necessária.'},
  {s:'Balcão de açougue',v:'R$ 4.000,00',u:'+ tubulação',d:'Mais o valor da metragem de tubulação necessária.'},
  {s:'Geladeira expositora',v:'R$ 4.000,00',u:'+ tubulação',d:'Mais o valor da metragem de tubulação necessária.'}
@@ -860,9 +859,6 @@ function renderDetails(){
    html=field('dQtd','Quantidade de equipamentos','Ex.: 2','number')+field('dTub','Metragem aproximada da tubulação (m)','Ex.: 15')
    +field('dLocal','Local de instalação','Cidade e tipo de estabelecimento')
    +area('dDesc','Descrição adicional','Medidas do espaço, ponto elétrico, prazo desejado…');
- } else if(s==='Quadro de comando'){
-   html=field('dQtd','Quantidade de pontos','Ex.: 3','number')+field('dLocal','Local de instalação','Cidade e tipo de estabelecimento')
-   +area('dDesc','Descrição adicional','Quais equipamentos o quadro vai comandar?');
  } else if(s==='Ar-condicionado Cassete'||s==='Ar-condicionado Piso Teto'){
    html=selField('dTipo','Tipo de equipamento',['Novo — preciso instalar','Já tenho o equipamento','Substituição de equipamento antigo'])
    +field('dQtd','Quantidade','Ex.: 2','number')+field('dLocal','Local de instalação','Cidade, bairro e tipo de ambiente')
